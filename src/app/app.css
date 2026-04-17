@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f7f0ff;
+}
+
+/* BOX */
+.box {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* LOGIN / REGISTER */
+.login, .register {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8c8dc, #cdb4f6);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  margin-top: 10px;
+  width: 100%;
+  background: #a855f7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #7e22ce;
+}
+
+/* DASHBOARD */
+.dashboard {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: linear-gradient(90deg, #fbc2eb, #a6c1ee);
+}
+
+/* CONTENT */
+.content {
+  padding: 30px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+.error {
+  color: #e11d48;
+  font-size: 12px;
+  margin: 5px 0;
+}
