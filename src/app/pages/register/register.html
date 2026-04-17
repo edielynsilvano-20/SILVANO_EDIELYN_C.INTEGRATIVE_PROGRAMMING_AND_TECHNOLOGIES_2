@@ -1,0 +1,25 @@
+<h2>Register</h2>
+
+<input placeholder="Name" [(ngModel)]="name" name="name">
+<input placeholder="Username" [(ngModel)]="username" name="username">
+<input placeholder="Email" [(ngModel)]="email" name="email">
+
+<button (click)="register()">Register</button>
+
+<h3>Users Table</h3>
+
+<table border="1" width="100%">
+  <tr>
+    <th>Name</th>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Role</th>
+  </tr>
+
+  <tr *ngFor="let user of users">
+    <td>{{ user.name }}</td>
+    <td>{{ user.username }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.role }}</td>
+  </tr>
+</table>
